@@ -14,7 +14,7 @@ export const siteConfig = {
     get github() {
       return `https://github.com/${siteConfig.github.username}`;
     },
-    linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://linkedin.com/in/your-profile",
+    linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/in/david-hawley-5936a817a/",
     email: process.env.NEXT_PUBLIC_EMAIL ?? "your@email.com",
   },
   location: "Earth, Milky Way",
